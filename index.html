@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Le Café en Alajuela Centro, Costa Rica. Café gourmet de especialidad directo de la finca, repostería artesanal francesa, desayunos y reservaciones en línea.">
+  <title>Le Café — Pastelería, Café de Especialidad y Cocina | Alajuela</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231D1B18'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23F6F3EC' font-family='Georgia, serif' font-size='26' letter-spacing='1'%3ELC%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Le Café inicio">
+        <span class="brand-wordmark">Le Café</span>
+        <span class="brand-location">Alajuela Centro</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#propuesta">Propuesta</a>
+        <a href="#carta">La Carta</a>
+        <a href="#espacio">El Espacio</a>
+        <a href="#reservaciones">Reservaciones</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+50640349031" class="header-phone">+506 4034 9031</a>
+        <a href="#reservaciones" class="btn btn-primary btn-sm">Reservar mesa</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Abrir menú de navegación"
+        >
+          <span class="menu-toggle-line"></span>
+          <span class="menu-toggle-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav" aria-label="Navegación móvil">
+        <a href="#propuesta">Propuesta</a>
+        <a href="#carta">La Carta</a>
+        <a href="#espacio">El Espacio</a>
+        <a href="#reservaciones">Reservaciones</a>
+        <a href="tel:+50640349031" class="mobile-phone">Llamar: +506 4034 9031</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- Hero Editorial -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-meta">
+            <span class="eyebrow">Alajuela, Costa Rica · Esquina N.O. Parque Juan Santamaría</span>
+            <span class="status-pill" id="open-status" aria-live="polite">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="open-status-text">Consultando horario</span>
+            </span>
+          </div>
+
+          <h1 class="hero-title">
+            Café de especialidad, <em>repostería fina</em> y cocina de día.
+          </h1>
+
+          <p class="hero-lead">
+            Un punto de encuentro en el corazón de Alajuela donde el grano costarricense directo de la finca convive con el obrador artesanal, desayunos pausados y pastelería de autor.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#reservaciones" class="btn btn-primary">Reservar una mesa</a>
+            <a href="#carta" class="btn btn-ghost">
+              <span>Explorar la carta</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+          <dl class="hero-facts">
+            <div>
+              <dt>Horario habitual</dt>
+              <dd>Lun–Sáb 07:00 – 19:00 · Dom 08:00 – 18:00</dd>
+            </div>
+            <div>
+              <dt>Instagram oficial</dt>
+              <dd><a href="https://www.instagram.com/lecafecr/" target="_blank" rel="noopener noreferrer">@lecafecr</a></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-media">
+          <figure class="editorial-frame editorial-frame--tall">
+            <img
+              src="assets/images/hero-cafe.jpg"
+              alt="Taza de latte de especialidad acompañada de croissant artesanal y tartaleta de frutos rojos sobre mesa de piedra"
+              width="800"
+              height="1000"
+              loading="eager"
+            >
+            <figcaption class="frame-caption">
+              <span>Extracción de la mañana · Obrador diario</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Propuesta / Pilares -->
+    <section class="section section-pillars" id="propuesta">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Nuestra propuesta</span>
+          <h2 class="section-title">Tres oficios bajo un mismo techo</h2>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-index">01</span>
+            <h3>Grano de finca costarricense</h3>
+            <p>Trabajamos con micro-lotes de altura cosechados en Costa Rica, calibrados cada mañana para espresso, métodos filtrados y extracciones en frío.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-index">02</span>
+            <h3>Obrador y pastelería fina</h3>
+            <p>Laminados de mantequilla, tartaletas de temporada, hojaldres salados y pasteles por encargo horneados en tandas cortas durante el día.</p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-index">03</span>
+            <h3>Mesa tranquila en Alajuela</h3>
+            <p>Desayunos completos, brunch de media mañana y almuerzos ligeros pensados para reuniones de trabajo, lectura o sobremesas sin prisa.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- La Carta -->
+    <section class="section section-menu" id="carta">
+      <div class="container">
+        <div class="menu-header">
+          <div>
+            <span class="eyebrow">Selección de temporada</span>
+            <h2 class="section-title">La Carta</h2>
+          </div>
+          <p class="menu-note">
+            Precios expresados en colones costarricenses (CRC), impuestos incluidos. Consulte por opciones sin lactosa y leches vegetales en barra.
+          </p>
+        </div>
+
+        <div class="menu-controls" aria-label="Filtros de la carta">
+          <div class="category-tabs" role="tablist" aria-label="Categorías del menú">
+            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-category="todos">Todos</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="desayunos">Desayunos</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="reposteria">Repostería</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="cafe">Café de Especialidad</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="almuerzos">Almuerzos</button>
+          </div>
+
+          <div class="menu-filters-right">
+            <div class="diet-filters" aria-label="Filtros dietéticos">
+              <button type="button" class="pill-btn is-active" data-diet="todos">Todo</button>
+              <button type="button" class="pill-btn" data-diet="vegetariano">Vegetariano</button>
+              <button type="button" class="pill-btn" data-diet="sin-gluten">Sin gluten</button>
+            </div>
+
+            <div class="search-box">
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <circle cx="7" cy="7" r="4.75" stroke="currentColor" stroke-width="1.35"/>
+                <path d="M10.5 10.5L13.5 13.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+              </svg>
+              <input
+                type="search"
+                id="menu-search"
+                placeholder="Buscar plato o bebida..."
+                aria-label="Buscar en la carta"
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-grid" id="menu-list" aria-live="polite">
+          <!-- Renderizado dinámicamente desde js/app.js -->
+        </div>
+
+        <div class="menu-empty" id="menu-empty" hidden>
+          <p>No encontramos preparaciones que coincidan con su búsqueda.</p>
+          <button type="button" class="btn btn-ghost btn-sm" id="reset-menu-filters">Restablecer filtros</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- El Espacio & Experiencia -->
+    <section class="section section-space" id="espacio">
+      <div class="container space-grid">
+        <div class="space-visuals">
+          <figure class="editorial-frame">
+            <img
+              src="assets/images/interior-cafe.jpg"
+              alt="Salón interior de Le Café con mesas de madera cálida, vitrina de pastelería e iluminación natural"
+              width="800"
+              height="640"
+              loading="lazy"
+            >
+          </figure>
+          <figure class="editorial-frame editorial-frame--offset">
+            <img
+              src="assets/images/brunch-plate.jpg"
+              alt="Plato de desayuno artesanal con huevos pochados sobre brioche tostado, aguacate y café frío"
+              width="640"
+              height="520"
+              loading="lazy"
+            >
+          </figure>
+        </div>
+
+        <div class="space-details">
+          <span class="eyebrow">El espacio y horarios</span>
+          <h2 class="section-title">Un refugio diurno frente al Parque Juan Santamaría</h2>
+          <p class="space-copy">
+            Pensado para comenzar la mañana con un espresso bien calibrado o cerrar la tarde con una porción de pastel recién salido de vitrina. Contamos con salón principal climatizado, mesa comunitaria y barra de métodos.
+          </p>
+
+          <div class="info-table">
+            <div class="info-row">
+              <span class="info-label">Dirección</span>
+              <span class="info-value">Esquina noroeste del Parque Juan Santamaría, Calle 2, Obispo Tristán, Alajuela Centro</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">Lunes a Sábado</span>
+              <span class="info-value">07:00 – 19:00</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">Domingos</span>
+              <span class="info-value">08:00 – 18:00</span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">Teléfono directo</span>
+              <span class="info-value"><a href="tel:+50640349031">+506 4034 9031</a></span>
+            </div>
+            <div class="info-row">
+              <span class="info-label">Redes sociales</span>
+              <span class="info-value"><a href="https://www.instagram.com/lecafecr/" target="_blank" rel="noopener noreferrer">instagram.com/lecafecr</a></span>
+            </div>
+          </div>
+
+          <div class="map-links">
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Parque+Juan+Santamaria+Alajuela+Costa+Rica"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost btn-sm"
+            >
+              Ver en Google Maps
+            </a>
+            <a
+              href="https://waze.com/ul?q=Parque%20Juan%20Santamaria%20Alajuela"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost btn-sm"
+            >
+              Abrir ruta en Waze
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservaciones -->
+    <section class="section section-reservations" id="reservaciones">
+      <div class="container reservation-grid">
+        <div class="reservation-intro">
+          <span class="eyebrow">Reservaciones y encargos</span>
+          <h2 class="section-title">Reserve su mesa</h2>
+          <p>
+            Asegure su lugar para desayunos de trabajo, celebraciones familiares o tardes de café. Si su grupo supera las 8 personas o desea encargar pastelería entera, indíquelo en las notas.
+          </p>
+
+          <ul class="policy-list">
+            <li>
+              <strong>Tolerancia de llegada:</strong>
+              <span>Mantenemos su mesa reservada durante 15 minutos posteriores a la hora acordada.</span>
+            </li>
+            <li>
+              <strong>Eventos y pedidos especiales:</strong>
+              <span>Pasteles enteros disponibles con al menos 48 horas de anticipación.</span>
+            </li>
+            <li>
+              <strong>Confirmación inmediata:</strong>
+              <span>Al enviar la solicitud recibirá su código de reserva y podrá enviarlo directamente por WhatsApp al equipo de salón.</span>
+            </li>
+          </ul>
+
+          <div class="saved-reservations" id="saved-reservations-box" hidden>
+            <h3 class="saved-title">Sus reservas recientes</h3>
+            <ul class="saved-list" id="saved-reservations-list"></ul>
+          </div>
+        </div>
+
+        <div class="reservation-card">
+          <form id="reservation-form" novalidate>
+            <div class="form-row form-row--2">
+              <div class="field">
+                <label for="res-name">Nombre completo</label>
+                <input type="text" id="res-name" name="name" autocomplete="name" placeholder="Ej. Sofía Mora" required>
+                <span class="field-error" id="err-name"></span>
+              </div>
+
+              <div class="field">
+                <label for="res-phone">Teléfono / WhatsApp</label>
+                <input type="tel" id="res-phone" name="phone" autocomplete="tel" placeholder="+506 8888 0000" required>
+                <span class="field-error" id="err-phone"></span>
+              </div>
+            </div>
+
+            <div class="form-row form-row--2">
+              <div class="field">
+                <label for="res-email">Correo electrónico</label>
+                <input type="email" id="res-email" name="email" autocomplete="email" placeholder="nombre@correo.com" required>
+                <span class="field-error" id="err-email"></span>
+              </div>
+
+              <div class="field">
+                <label for="res-guests">Personas</label>
+                <select id="res-guests" name="guests" required>
+                  <option value="1">1 persona</option>
+                  <option value="2" selected>2 personas</option>
+                  <option value="3">3 personas</option>
+                  <option value="4">4 personas</option>
+                  <option value="5">5 personas</option>
+                  <option value="6">6 personas</option>
+                  <option value="8">8 personas</option>
+                  <option value="10">10+ personas (mesa grupal)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-row form-row--3">
+              <div class="field">
+                <label for="res-date">Fecha</label>
+                <input type="date" id="res-date" name="date" required>
+                <span class="field-error" id="err-date"></span>
+              </div>
+
+              <div class="field">
+                <label for="res-time">Hora</label>
+                <select id="res-time" name="time" required>
+                  <!-- Generado dinámicamente según el día -->
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="res-zone">Ambiente</label>
+                <select id="res-zone" name="zone">
+                  <option value="Salón principal">Salón principal</option>
+                  <option value="Cerca de ventana">Cerca de ventana</option>
+                  <option value="Barra de café">Barra de café</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="res-notes">Notas u ocasión especial (opcional)</label>
+              <textarea id="res-notes" name="notes" rows="3" placeholder="Alergias alimentarias, silla para bebé, celebración o solicitud de pastel..."></textarea>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary btn-full">Confirmar solicitud de reserva</button>
+              <p class="form-disclaimer">Sus datos se utilizan únicamente para gestionar su mesa en Le Café.</p>
+            </div>
+          </form>
+
+          <div class="confirmation-panel" id="confirmation-panel" hidden aria-live="polite">
+            <div class="confirmation-header">
+              <span class="confirmation-badge">Reserva registrada</span>
+              <span class="confirmation-code" id="conf-code">LC-0000</span>
+            </div>
+            <h3>Le esperamos en Le Café</h3>
+            <p class="confirmation-summary" id="conf-summary"></p>
+
+            <div class="confirmation-actions">
+              <a href="#" id="conf-whatsapp" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                Enviar confirmación por WhatsApp
+              </a>
+              <button type="button" id="conf-copy" class="btn btn-ghost">Copiar resumen</button>
+              <button type="button" id="conf-new" class="btn btn-ghost">Nueva reserva</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="brand-wordmark">Le Café</span>
+        <p>Pastelería artesanal, cocina de día y café de especialidad costarricense en el centro de Alajuela.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Secciones</h4>
+        <ul>
+          <li><a href="#propuesta">Propuesta</a></li>
+          <li><a href="#carta">La Carta</a></li>
+          <li><a href="#espacio">El Espacio</a></li>
+          <li><a href="#reservaciones">Reservaciones</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Ubicación y contacto</h4>
+        <ul>
+          <li>Parque Juan Santamaría, Alajuela</li>
+          <li><a href="tel:+50640349031">+506 4034 9031</a></li>
+          <li><a href="https://www.instagram.com/lecafecr/" target="_blank" rel="noopener noreferrer">@lecafecr en Instagram</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Horarios</h4>
+        <ul>
+          <li>Lunes a Sábado: 07:00 – 19:00</li>
+          <li>Domingos: 08:00 – 18:00</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>Le Café · Alajuela, Costa Rica</span>
+      <span id="footer-year"></span>
+    </div>
+  </footer>
+</body>
+</html>
